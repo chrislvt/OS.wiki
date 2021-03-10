@@ -7,7 +7,7 @@
 
 | Номер | Тема | Вопросы |
 | --- | --- | --- |
-| [1][nlab_01] | Демоны | [Вопросики] |
+| [1][nlab_01] | Демоны | [Вопросики][nlab_01_q] |
 | [2][nlab_02] | Директории | [Вопросики] |
 | [3] | --- | [Вопросики] |
 | [4] | ---| [Вопросики] |
@@ -73,5 +73,6 @@
  [sem_04]:<https://github.com/chrislvt/OS/wiki/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-04.-%D0%A2%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB-Unix,-%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D1%8B,-%D0%BE%D0%BF%D1%82%D0%B8%D0%BC%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-fork.>
 
  [nlab_01]:<https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%BC%D0%BE%D0%BD_(%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0)>
+ [nlab_01_q]:<https://github.com/chrislvt/OS/wiki/%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B-%D0%BF%D0%BE-%D0%9B%D0%A01.-%D0%94%D0%B5%D0%BC%D0%BE%D0%BD%D1%8B>
  [nlab_02]:<https://losst.ru/42-komandy-linux-kotorye-vy-dolzhny-znat>
  [nsem_02]:<https://github.com/chrislvt/OS/wiki/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-04.-%D0%A2%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB-Unix,-%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D1%8B,-%D0%BE%D0%BF%D1%82%D0%B8%D0%BC%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-fork.>
