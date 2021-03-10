@@ -13,9 +13,11 @@
 | Номер | Тема | Вопросы |
 | --- | --- | --- |
 | [1][lab_01] | Обработчик прерываний int8h | [Вопросики][lab_01_q] |
-| [2][lab_02] | -- | -- |
-
-
+| [2][lab_02] | Переход в защищенный режим | [Вопросики][lab_02_q] |
+| [3] | --- | [Вопросики] |
+| [4] | ---| [Вопросики][lab_04_q] |
+| [5] | ---| [Вопросики][lab_05_q] |
+| [6] | ---| [Вопросики][lab_06_q] |
 
  [dill]: <https://github.com/joemccann/dillinger>
  [5_lec_fast]: <https://github.com/chrislvt/OS/wiki/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8.-%D0%9A%D1%80%D0%B0%D1%82%D0%BA%D0%BE%D0%B5-%D1%81%D0%BE%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D0%BD%D0%B8%D0%B5>
@@ -25,3 +27,6 @@
  [lab_01]:<https://github.com/chrislvt/OS/wiki/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-01.-%D0%9E%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA-%D0%BF%D1%80%D0%B5%D1%80%D1%8B%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-int-8h.>
  [lab_01_q]:<https://github.com/chrislvt/OS/wiki/%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B-%D0%BF%D0%BE-%D0%9B%D0%A0-%E2%84%961-(%D1%87%D0%B0%D1%81%D1%82%D1%8C-2)>
  [lab_02]:<https://github.com/chrislvt/OS/wiki/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-02.-%D0%81%D0%B1%D0%B0%D0%BD%D1%8B%D0%B9-%D0%BF%D0%B8%D0%B7%D0%B4%D0%B5%D1%86.>
+ [lab_04_q]:<https://github.com/chrislvt/OS/wiki/%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B-%D0%BF%D0%BE-%D0%9B%D0%A0-%E2%84%962-%D0%BF%D0%BE-UNIX-(%D0%9B%D0%A0-%E2%84%964)>
+ [lab_05_q]:<https://github.com/chrislvt/OS/wiki/%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B-%D0%BF%D0%BE-%D0%9B%D0%A0-%E2%84%963-%D0%BF%D0%BE-UNIX-(%D0%9B%D0%A0-%E2%84%965)>
+ [lab_06_q]:<https://github.com/chrislvt/OS/wiki/%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B-%D0%BF%D0%BE-%D0%9B%D0%A0-%E2%84%966>
