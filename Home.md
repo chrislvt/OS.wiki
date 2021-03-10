@@ -21,10 +21,11 @@
 
 | Темы |
 | --- |
-|[Сем. 1](https://github.com/chrislvt/OS/wiki/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-01.)|
-|[Сем. 2](https://github.com/chrislvt/OS/wiki/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-02.)|
-|[Сем. 3](https://github.com/chrislvt/OS/wiki/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-03.-%D0%9F%D1%80%D0%B5%D1%80%D1%8B%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B2-%D0%B7%D0%B0%D1%89%D0%B8%D1%89%D0%B5%D0%BD%D0%BD%D0%BE%D0%BC-%D1%80%D0%B5%D0%B6%D0%B8%D0%BC%D0%B5.-%D0%A2%D0%B5%D0%BD%D0%B5%D0%B2%D1%8B%D0%B5-%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D1%8B.-%D0%9D%D0%B0%D1%87%D0%B0%D0%BB%D0%BE-MSI.)|
-|[Сем. 4](https://github.com/chrislvt/OS/wiki/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-04.-%D0%A2%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB-Unix,-%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D1%8B,-%D0%BE%D0%BF%D1%82%D0%B8%D0%BC%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-fork.)|
+|---|
+|[Семинар 2. Загружаемые модули ядра][nsem_02]|
+|---|
+|---|
+
 
 # 5 семестр
 
@@ -45,6 +46,13 @@
 
 ## Семинары:
 
+| Темы |
+| --- |
+|[Семинар 1. Обработчики прерываний. Режимы работы][sem_01]|
+|[Семинар 2. Переход в защищенный режим. Таблицы][sem_02]|
+|[Семинар 3. Прерывания в защищенном режиме. Теневые регистры. Начало MSI.][sem_03]|
+|[Семинар 4. Терминал Unix, процессы, оптимизация fork.][sem_04]|
+
 
  [dill]: <https://github.com/joemccann/dillinger>
  [5_lec_fast]: <https://github.com/chrislvt/OS/wiki/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8.-%D0%9A%D1%80%D0%B0%D1%82%D0%BA%D0%BE%D0%B5-%D1%81%D0%BE%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D0%BD%D0%B8%D0%B5>
@@ -58,5 +66,11 @@
  [lab_05_q]:<https://github.com/chrislvt/OS/wiki/%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B-%D0%BF%D0%BE-%D0%9B%D0%A0-%E2%84%963-%D0%BF%D0%BE-UNIX-(%D0%9B%D0%A0-%E2%84%965)>
  [lab_06_q]:<https://github.com/chrislvt/OS/wiki/%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B-%D0%BF%D0%BE-%D0%9B%D0%A0-%E2%84%966>
 
+ [sem_01]:<https://github.com/chrislvt/OS/wiki/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-01.>
+ [sem_02]:<https://github.com/chrislvt/OS/wiki/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-02.>
+ [sem_03]:<https://github.com/chrislvt/OS/wiki/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-03.-%D0%9F%D1%80%D0%B5%D1%80%D1%8B%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B2-%D0%B7%D0%B0%D1%89%D0%B8%D1%89%D0%B5%D0%BD%D0%BD%D0%BE%D0%BC-%D1%80%D0%B5%D0%B6%D0%B8%D0%BC%D0%B5.-%D0%A2%D0%B5%D0%BD%D0%B5%D0%B2%D1%8B%D0%B5-%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D1%8B.-%D0%9D%D0%B0%D1%87%D0%B0%D0%BB%D0%BE-MSI.>
+ [sem_04]:<https://github.com/chrislvt/OS/wiki/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-04.-%D0%A2%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB-Unix,-%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D1%8B,-%D0%BE%D0%BF%D1%82%D0%B8%D0%BC%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-fork.>
+
  [nlab_01]:<https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%BC%D0%BE%D0%BD_(%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0)>
  [nlab_02]:<https://losst.ru/42-komandy-linux-kotorye-vy-dolzhny-znat>
+ [nsem_02]:<https://github.com/chrislvt/OS/wiki/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-04.-%D0%A2%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB-Unix,-%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D1%8B,-%D0%BE%D0%BF%D1%82%D0%B8%D0%BC%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-fork.>
