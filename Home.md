@@ -31,8 +31,8 @@
 |[Семинар 5. 4лр 2 часть конец][nsem_05]|
 |[Семинар 6. Open лр 5][nsem_06]|
 |[Семинар 7. Системный вызов open][nsem_07]|
-|---|
-|---|
+|[Семинар 8. Tasklet][nsem_08]|
+|[Семинар 9. Очереди работ][nsem_09]|
 
 [nsem_02]:<https://github.com/chrislvt/OS/wiki/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-02.-%D0%97%D0%B0%D0%B3%D1%80%D1%83%D0%B6%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D0%B8-%D1%8F%D0%B4%D1%80%D0%B0.>
 
@@ -45,6 +45,10 @@
 [nsem_06]:<https://github.com/chrislvt/OS/wiki/%D0%9E%D0%A1-%D0%A1%D0%95%D0%9C%D0%98%D0%9D%D0%90%D0%A0-6-%D0%9B%D0%90%D0%91%D0%90-5-%D0%9E%D0%9F%D0%95%D0%9D>
 
 [nsem_07]:<https://github.com/chrislvt/OS/wiki/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-6.-%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D1%8B%D0%B9-%D0%B2%D1%8B%D0%B7%D0%BE%D0%B2-open>
+
+[nsem_08]:<https://github.com/chrislvt/OS/wiki/06-%D1%81%D0%B5%D0%BC-%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-8-Tasklet-31.05.21>
+
+[nsem_09]:<https://github.com/chrislvt/OS/wiki/06-%D1%81%D0%B5%D0%BC-%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-9-03.06.21-%D0%9E%D1%87%D0%B5%D1%80%D0%B5%D0%B4%D0%B8-%D1%80%D0%B0%D0%B1%D0%BE%D1%82>
 
 # Прошлый тред >> 5 семестр
 
