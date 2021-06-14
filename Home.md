@@ -26,7 +26,8 @@
 | --- |
 |---|
 |[Семинар 2. Загружаемые модули ядра][nsem_02]|
-|[Семинар 3.][nsem_03]|
+|[Семинар 3. 4лр 1 часть][nsem_03]|
+|[Семинар 4. 4лр 2 часть начало][nsem_04]|
 
 |---|
 |---|
@@ -34,6 +35,8 @@
 [nsem_02]:<https://github.com/chrislvt/OS/wiki/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-02.-%D0%97%D0%B0%D0%B3%D1%80%D1%83%D0%B6%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D0%B8-%D1%8F%D0%B4%D1%80%D0%B0.>
 
 [nsem_03]:<https://github.com/chrislvt/OS/wiki/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-3-%D0%A4%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B0%D1%8F-%D1%81%D0%B8%D1%81%D1%82%D0%BC%D0%B0-proc-%D0%BB%D1%80-4.1>
+
+[nsem_04]:<https://github.com/chrislvt/OS/wiki/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-4-(6-%D1%81%D0%B5%D0%BC%D0%B5%D1%81%D1%82%D1%80)>
 
 # Прошлый тред >> 5 семестр
 
