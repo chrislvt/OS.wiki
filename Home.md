@@ -29,7 +29,7 @@
 |[Семинар 3. 4лр 1 часть][nsem_03]|
 |[Семинар 4. 4лр 2 часть начало][nsem_04]|
 |[Семинар 5. 4лр 2 часть конец][nsem_05]|
-
+|[Семинар 6. Open лр 5][nsem_06]|
 |---|
 |---|
 
@@ -40,6 +40,8 @@
 [nsem_04]:<https://github.com/chrislvt/OS/wiki/%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-4-(6-%D1%81%D0%B5%D0%BC%D0%B5%D1%81%D1%82%D1%80)>
 
 [nsem_05]:<https://github.com/chrislvt/OS/wiki/%D0%BE%D1%81-%D1%81%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-5-%D0%BB%D0%B0%D0%B1-4.2-2-%D1%87%D0%B0%D1%81%D1%82%D1%8C-proc_write>
+
+[nsem_06]:<https://github.com/chrislvt/OS/wiki/%D0%9E%D0%A1-%D0%A1%D0%95%D0%9C%D0%98%D0%9D%D0%90%D0%A0-6-%D0%9B%D0%90%D0%91%D0%90-5-%D0%9E%D0%9F%D0%95%D0%9D>
 
 # Прошлый тред >> 5 семестр
 
